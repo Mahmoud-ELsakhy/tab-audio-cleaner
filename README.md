@@ -15,6 +15,6 @@ GTCRN و pffft و web-noise-suppressor (التفاصيل في `CREDITS.txt`).
 
 © 2026 Mahmoud ELsakhy
 
-## للتواصل
-- البريد: mahmoudelsakhy51@gmail.com
+## Contact
+- Email: mahmoudelsakhy51@gmail.com
 - LinkedIn: [Mahmoud-ELsakhy](https://www.linkedin.com/in/Mahmoud-ELsakhy)
